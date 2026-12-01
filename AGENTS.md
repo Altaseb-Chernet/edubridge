@@ -154,8 +154,8 @@ The global `errorHandler` middleware handles all of the above plus Zod and Prism
 - **No boilerplate**: Write concise, high-density code. Avoid wrapper classes or factory functions that add no value.
 
 ### 7.3. Zero Blast Radius
-- **Never break working features** — All existing functionality must remain intact after every change.
-- **Never touch unrelated files** — Confine modifications strictly to the files required for the task.
+- **Never break working features** — All  existing functionality must remain intact after eve ry change.
+- **Never touch unrelated files** — Confine modifications strictly to the files required for the task.   
 - **Never scatter code** — Do not create ad-hoc files or folders outside the established structure.
 
 ### 7.4. Database Safety
